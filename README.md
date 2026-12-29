@@ -1,10 +1,16 @@
 # atlas-099-rcsiner
 
-Sine-based waveshaper (VST3/CLAP)
+**Sine bend** · Bend peaks with seven sine waveshapers.
+
+![Atlas 099 Sine bend CLAP editor with Sync, Pull, Deform and Stages controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [RCJacH/RCSiner](https://github.com/RCJacH/RCSiner) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sine-based waveshaper (VST3/CLAP)
 
 ## Download (Linux & macOS CLAP)
 
